@@ -8,6 +8,9 @@ export default function Home() {
       <h1 className="text-center text-4xl font-semibold tracking-tight">
         {greeting}
       </h1>
+      <p className="text-center text-xl">
+        Built during the Building with AI agents course.
+      </p>
       <Today />
     </main>
   );
